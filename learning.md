@@ -1,4 +1,5 @@
 ---
+title: 学习
 layout: default
 permalink: /learning/
 ---
