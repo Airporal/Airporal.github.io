@@ -10,6 +10,8 @@ layout: home
 
 <div style="display:flex;align-items:center;gap:1rem;margin:1.5rem 0"><a href="https://github.com/Airporal"><img src="https://github.com/Airporal.png?size=160" alt="Airporal 的 GitHub 头像" width="96" height="96" style="border-radius:50%;object-fit:cover"></a><div><strong>Airporal</strong><br><a href="https://github.com/Airporal">GitHub 主页 →</a></div></div>
 
+邮箱：[airporal255@gmail.com](mailto:airporal255@gmail.com)
+
 ## 精选项目
 
 ### [UUVTracking](https://github.com/Airporal/UUVTracking)
