@@ -4,7 +4,7 @@ permalink: /learning/design/
 ---
 <link rel="stylesheet" href="/assets/learning.css">
 <article class="topic-page">
-<a class="back" href="/learning/">← 返回学习</a>
+<a class="back" href="/learning/">← 返回学习</a><a class="catalog-return" href="#">← 返回目录</a>
 <h1>机器人设计</h1>
 <p class="lead">从任务需求出发，理解机构、驱动、感知与系统集成的基本取舍。</p>
 <nav class="topic-nav" aria-label="章节目录"><h2>目录</h2><ol><li><a href="#requirements">需求与架构</a> — 将任务转化为指标。</li><li><a href="#mechanism">机构与驱动</a> — 选择自由度、传动和执行器。</li><li><a href="#integration">感知与集成</a> — 连接传感器、电源和计算。</li><li><a href="#testing">验证与迭代</a> — 通过原型与测试改进设计。</li></ol></nav>
