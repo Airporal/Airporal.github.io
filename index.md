@@ -5,6 +5,9 @@ layout: home
 欢迎来到我的博客。
 
 文章即将更新。
+
+<img src="/assets/ocean-hero.svg" alt="深海中水下机器人与声呐的插画" style="display:block;width:100%;height:auto;border-radius:20px;margin:28px 0;">
+
 ## 精选项目
 
 ### [UUVTracking](https://github.com/Airporal/UUVTracking)
