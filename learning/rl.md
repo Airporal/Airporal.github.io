@@ -4,7 +4,7 @@ permalink: /learning/rl/
 ---
 <link rel="stylesheet" href="/assets/learning.css">
 <article class="topic-page">
-<a class="back" href="/learning/">← 返回学习</a>
+<a class="back" href="/learning/">← 返回学习</a><a class="catalog-return" href="#">← 返回目录</a>
 <h1>深度强化学习</h1>
 <p class="lead">认识智能体如何通过与环境交互学习策略，以及深度网络在其中的作用。</p>
 <nav class="topic-nav" aria-label="章节目录"><h2>目录</h2><ol><li><a href="#loop">交互与回报</a> — 状态、动作和奖励。</li><li><a href="#value">策略与价值</a> — 如何评价和选择行为。</li><li><a href="#deep">深度强化学习</a> — 用网络近似策略或价值。</li><li><a href="#practice">训练与评估</a> — 探索、泛化和仿真迁移。</li></ol></nav>
