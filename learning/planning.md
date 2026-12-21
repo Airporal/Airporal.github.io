@@ -4,7 +4,7 @@ permalink: /learning/planning/
 ---
 <link rel="stylesheet" href="/assets/learning.css">
 <article class="topic-page">
-<a class="back" href="/learning/">← 返回学习</a>
+<a class="back" href="/learning/">← 返回学习</a><a class="catalog-return" href="#">← 返回目录</a>
 <h1>机器人运动规划</h1>
 <p class="lead">从空间表示到路径和轨迹，理解机器人如何在约束下到达目标。</p>
 <nav class="topic-nav" aria-label="章节目录"><h2>目录</h2><ol><li><a href="#space">配置空间</a> — 表示状态与障碍。</li><li><a href="#search">路径搜索</a> — 比较搜索与采样方法。</li><li><a href="#trajectory">轨迹生成</a> — 为路径加入时间。</li><li><a href="#execution">执行与重规划</a> — 应对变化和误差。</li></ol></nav>
