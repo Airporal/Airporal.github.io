@@ -8,6 +8,8 @@ layout: home
 
 <img src="/assets/ocean-hero.svg" alt="深海中水下机器人与声呐的插画" style="display:block;width:100%;height:auto;border-radius:20px;margin:28px 0;">
 
+<div style="display:flex;align-items:center;gap:1rem;margin:1.5rem 0"><a href="https://github.com/Airporal"><img src="https://github.com/Airporal.png?size=160" alt="Airporal 的 GitHub 头像" width="96" height="96" style="border-radius:50%;object-fit:cover"></a><div><strong>Airporal</strong><br><a href="https://github.com/Airporal">GitHub 主页 →</a></div></div>
+
 ## 精选项目
 
 ### [UUVTracking](https://github.com/Airporal/UUVTracking)
@@ -21,4 +23,4 @@ layout: home
 
 ## 探索
 
-[项目](/projects/) · [文章](/articles/) · [关于](/about/)
+[项目](/projects/) · [文章](/articles/) · [关于](/about/) · [学习](/learning/)
