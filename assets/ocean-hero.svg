@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">深海探索</title>
+  <desc id="desc">一幅以深海、水下机器人和声呐为主题的插画。</desc>
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071528"/><stop offset=".55" stop-color="#0b3450"/><stop offset="1" stop-color="#08627a"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#4cf2df" stop-opacity=".45"/><stop offset="1" stop-color="#4cf2df" stop-opacity="0"/></radialGradient>
+    <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d0fff7"/><stop offset=".48" stop-color="#65d9df"/><stop offset="1" stop-color="#16869d"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#a4f9f0" stroke-opacity=".09"/></pattern>
+  </defs>
+  <rect width="1200" height="520" rx="28" fill="url(#sea)"/>
+  <rect width="1200" height="520" rx="28" fill="url(#grid)"/>
+  <circle cx="935" cy="225" r="340" fill="url(#glow)"/>
+  <g fill="none" stroke="#a6fff1" stroke-opacity=".18"><path d="M0 386C180 326 260 460 460 392S800 340 1200 398"/><path d="M0 417C190 357 260 491 460 423S800 371 1200 429"/><path d="M0 448C190 388 260 522 460 454S800 402 1200 460"/></g>
+  <g fill="#a9fff1" opacity=".65"><circle cx="100" cy="80" r="2"/><circle cx="530" cy="92" r="3"/><circle cx="1090" cy="95" r="3"/><circle cx="1030" cy="432" r="2"/><circle cx="580" cy="422" r="2"/><circle cx="705" cy="95" r="2"/></g>
+  <g font-family="Arial, sans-serif"><text x="76" y="112" fill="#78e9df" font-size="18" font-weight="700" letter-spacing="5">AIRPORAL / BLOG</text><text x="76" y="200" fill="#f1fffc" font-size="64" font-weight="700" letter-spacing="-2">Into the blue</text><text x="78" y="248" fill="#b4d9e3" font-size="21" letter-spacing="2">EXPLORE  ·  BUILD  ·  SHARE</text><path d="M78 294H242" stroke="#69e3d7" stroke-width="3"/><circle cx="249" cy="294" r="5" fill="#69e3d7"/><text x="78" y="340" fill="#81bfcb" font-size="16" letter-spacing="3">ROBOTICS / DISCOVERY</text></g>
+  <g fill="none" stroke="#80f8e5" stroke-width="2" opacity=".42"><circle cx="963" cy="260" r="60"/><circle cx="963" cy="260" r="100"/><circle cx="963" cy="260" r="140"/><path d="M963 98V422M801 260H1125" stroke-dasharray="5 10"/></g>
+  <g transform="translate(640 191)"><path d="M46 72L0 30L7 85L0 138L46 105Z" fill="#47bcc8" stroke="#b7fff1" stroke-width="3"/><path d="M54 64C95 22 224 20 280 69C299 86 299 98 280 113C224 152 95 148 54 108C40 95 40 77 54 64Z" fill="url(#hull)" stroke="#d7fff7" stroke-width="4"/><path d="M113 40L130 10H191L207 37" fill="#267d91" stroke="#b7fff1" stroke-width="3"/><path d="M109 132L130 158H189L208 133" fill="#267d91" stroke="#b7fff1" stroke-width="3"/><circle cx="220" cy="86" r="29" fill="#103950" stroke="#d5fff8" stroke-width="4"/><circle cx="220" cy="86" r="17" fill="#59e5dd" opacity=".8"/><path d="M82 88H153" stroke="#0e657a" stroke-width="7" stroke-linecap="round"/><circle cx="173" cy="88" r="5" fill="#0e657a"/></g>
+  <g fill="none" stroke="#a0ffed" stroke-width="2" opacity=".7"><path d="M939 231L970 216L985 230"/><path d="M940 290L976 305L992 290"/><circle cx="1007" cy="260" r="6"/></g>
+</svg>
