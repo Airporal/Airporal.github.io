@@ -4,7 +4,7 @@ permalink: /learning/control/
 ---
 <link rel="stylesheet" href="/assets/learning.css">
 <article class="topic-page">
-<a class="back" href="/learning/">← 返回学习</a>
+<a class="back" href="/learning/">← 返回学习</a><a class="catalog-return" href="#">← 返回目录</a>
 <h1>机器人运动控制</h1>
 <p class="lead">从位姿、模型到反馈与状态估计，建立运动控制的基本框架。</p>
 <nav class="topic-nav" aria-label="章节目录"><h2>目录</h2><ol><li><a href="#pose">位姿与坐标系</a> — 描述机器人在哪里。</li><li><a href="#models">运动学与动力学</a> — 建立运动与作用力的关系。</li><li><a href="#feedback">反馈控制</a> — 用误差修正动作。</li><li><a href="#estimation">状态估计</a> — 利用传感器推断状态。</li></ol></nav>
