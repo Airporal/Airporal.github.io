@@ -4,7 +4,7 @@ permalink: /learning/underwater/
 ---
 <link rel="stylesheet" href="/assets/learning.css">
 <article class="topic-page">
-<a class="back" href="/learning/">← 返回学习</a>
+<a class="back" href="/learning/">← 返回学习</a><a class="catalog-return" href="#">← 返回目录</a>
 <h1>水下机器人</h1>
 <p class="lead">从平台类型到水下运动、感知与通信，认识水下机器人的基础。</p>
 <nav class="topic-nav" aria-label="章节目录"><h2>目录</h2><ol><li><a href="#platform">平台类型</a> — ROV 与 AUV。</li><li><a href="#motion">受力与推进</a> — 浮力、阻力和推进器。</li><li><a href="#sensing">感知与定位</a> — 水下传感器与状态估计。</li><li><a href="#communication">通信与环境</a> — 信道和环境限制。</li></ol></nav>
